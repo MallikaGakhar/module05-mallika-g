@@ -1,0 +1,29 @@
+TY  - JOUR
+DB  - PubMed
+AU  - Yun, Taedong
+AU  - Li, Helen
+AU  - Chang, Pi-Chuan
+AU  - Lin, Michael F
+AU  - Carroll, Andrew
+AU  - McLean, Cory Y
+T1  - Accurate, scalable cohort variant calls using DeepVariant and GLnexus
+LA  - eng
+SN  - 1367-4811
+SN  - 1367-4803
+Y1  - 2021/04/05
+AB  - MOTIVATION: Population-scale sequenced cohorts are foundational resources for genetic analyses, but processing raw reads into analysis-ready cohort-level variants remains challenging. RESULTS: We introduce an open-source cohort-calling method that uses the highly accurate caller DeepVariant and scalable merging tool GLnexus. Using callset quality metrics based on variant recall and precision in benchmark samples and Mendelian consistency in father-mother-child trios, we optimize the method across a range of cohort sizes, sequencing methods and sequencing depths. The resulting callsets show consistent quality improvements over those generated using existing best practices with reduced cost. We further evaluate our pipeline in the deeply sequenced 1000 Genomes Project (1KGP) samples and show superior callset quality metrics and imputation reference panel performance compared to an independently generated GATK Best Practices pipeline. AVAILABILITY AND IMPLEMENTATION: We publicly release the 1KGP individual-level variant calls and cohort callset (https://console.cloud.google.com/storage/browser/brain-genomics-public/research/cohort/1KGP) to foster additional development and evaluation of cohort merging methods as well as broad studies of genetic variation. Both DeepVariant (https://github.com/google/deepvariant) and GLnexus (https://github.com/dnanexus-rnd/GLnexus) are open-source, and the optimized GLnexus setup discovered in this study is also integrated into GLnexus public releases v1.2.2 and later. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.
+SP  - 5582
+EP  - 5589
+VL  - 36
+IS  - 24
+AN  - 33399819
+UR  - https://pubmed.ncbi.nlm.nih.gov/33399819
+DO  - 10.1093/bioinformatics/btaa1081
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023681/
+U1  - 33399819[pmid]
+U2  - PMC8023681[pmcid]
+U4  - 6064144[PII]
+J2  - Bioinformatics
+JF  - Bioinformatics (Oxford, England)
+CY  - England
+ER  - 

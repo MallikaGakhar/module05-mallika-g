@@ -1,0 +1,211 @@
+TY  - JOUR
+ID  - Begum
+DB  - PubMed
+AU  - Begum, M Baritha
+AU  - Deepa, N
+AU  - Uddin, Mueen
+AU  - Kaluri, Rajesh
+AU  - Abdelhaq, Maha
+AU  - Alsaqour, Raed
+T1  - An efficient and secure compression technique for data protection using burrows-wheeler transform algorithm
+LA  - eng
+SN  - 2405-8440
+SN  - 2405-8440
+Y1  - 2023/06/23
+AB  - Data stored on physical storage devices and transmitted over communication channels often have a lot of redundant information, which can be reduced through compression techniques to conserve space and reduce the time it takes to transmit the data. The need for adequate security measures, such as secret key control in specific techniques, raises concerns about data exposure to potential attacks. Encryption plays a vital role in safeguarding information and maintaining its confidentiality by utilizing a secret key to make the data unreadable and unalterable. The focus of this paper is to tackle the challenge of simultaneously compressing and encrypting data without affecting the efficacy of either process. The authors propose an efficient and secure compression method incorporating a secret key to accomplish this goal. Encoding input data involves scrambling it with a generated key and then transforming it through the Burrows-Wheeler Transform (BWT). Subsequently, the output from the BWT is compressed through both Move-To-Front Transform and Run-Length Encoding. This method blends the cryptographic principles of confusion and diffusion into the compression process, enhancing its performance. The proposed technique is geared towards providing robust encryption and sufficient compression. Experimentation results show that it outperforms other techniques in terms of compression ratio. A security analysis of the technique has determined that it is susceptible to the secret key and plaintext, as measured by the unicity distance. Additionally, the results of the proposed technique showed a significant improvement with a compression ratio close to 90% after passing all the test text files.
+SP  - e17602
+EP  - e17602
+VL  - 9
+IS  - 6
+AN  - 37457815
+UR  - https://pubmed.ncbi.nlm.nih.gov/37457815
+DO  - 10.1016/j.heliyon.2023.e17602
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10347677/
+U1  - 37457815[pmid]
+U2  - PMC10347677[pmcid]
+U4  - S2405-8440(23)04810-7[PII]
+J2  - Heliyon
+JF  - Heliyon
+KW  - Burrows-wheeler transform
+KW  - Encryption
+KW  - Keyed scrambling
+KW  - Move-to-front transform
+KW  - Run-length encoding (RLE)
+CY  - England
+ER  - 
+TY  - JOUR
+ID  - Carter
+DB  - PubMed
+AU  - Carter, John Lawrence
+AU  - Stevens, Harlan
+AU  - Ridge, Perry G
+AU  - Johnson, Steven Michael
+T1  - Short Sequence Aligner Benchmarking for Chromatin Research
+LA  - eng
+SN  - 1422-0067
+Y1  - 2023/09/14
+AB  - Much of today's molecular science revolves around next-generation sequencing. Frequently, the first step in analyzing such data is aligning sequencing reads to a reference genome. This step is often taken for granted, but any analysis downstream of the alignment will be affected by the aligner's ability to correctly map sequences. In most cases, for research into chromatin structure and nucleosome positioning, ATAC-seq, ChIP-seq, and MNase-seq experiments use short read lengths. How well aligners manage these reads is critical. Most aligner programs will output mapped reads and unmapped reads. However, from a biological point of view, reads will fall into one of three categories: correctly mapped, incorrectly mapped, and unmapped. While increased sequencing depth can often compensate for unmapped reads, incorrectly and correctly mapped reads appear algorithmically identical but can produce biologically significant alterations in the results. For this reason, we are benchmarking various alignment programs to determine their propensity to incorrectly map short reads. As short-read alignment is an important step in ATAC-seq, ChIP-seq, and MNase-seq experiments, caution should be taken in mapping reads to ensure that the most accurate conclusions can be made from the data generated. Our analysis is intended to help investigators new to the field pick the alignment program best suited for their experimental conditions. In general, the aligners we tested performed well. BWA, Bowtie2, and Chromap were all exceptionally accurate, and we recommend using them. Furthermore, we show that longer read lengths do in fact lead to more accurate mappings.
+SP  - 14074
+VL  - 24
+IS  - 18
+AN  - 37762379
+UR  - https://pubmed.ncbi.nlm.nih.gov/37762379
+DO  - 10.3390/ijms241814074
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10531285/
+U1  - 37762379[pmid]
+U2  - PMC10531285[pmcid]
+U4  - ijms241814074[PII]
+J2  - Int J Mol Sci
+JF  - International journal of molecular sciences
+KW  - ChIP-seq
+KW  - NGS
+KW  - alignment programs
+KW  - *Chromatin/genetics
+KW  - *Benchmarking
+KW  - Sequence Alignment
+KW  - Genome
+KW  - High-Throughput Nucleotide Sequencing/methods
+KW  - Sequence Analysis, DNA/methods
+KW  - Software
+KW  - Algorithms
+CY  - Switzerland
+ER  - 
+TY  - JOUR
+ID  - Li
+DB  - PubMed
+AU  - Li, Heng
+AU  - Handsaker, Bob
+AU  - Wysoker, Alec
+AU  - Fennell, Tim
+AU  - Ruan, Jue
+AU  - Homer, Nils
+AU  - Marth, Gabor
+AU  - Abecasis, Goncalo
+AU  - Durbin, Richard
+AU  - 1000 Genome Project Data Processing Subgroup
+T1  - The Sequence Alignment/Map format and SAMtools
+LA  - eng
+SN  - 1367-4811
+SN  - 1367-4803
+Y1  - 2009/08/15
+ET  - 2009/06/08
+AB  - SUMMARY: The Sequence Alignment/Map (SAM) format is a generic alignment format for storing read alignments against reference sequences, supporting short and long reads (up to 128 Mbp) produced by different sequencing platforms. It is flexible in style, compact in size, efficient in random access and is the format in which alignments from the 1000 Genomes Project are released. SAMtools implements various utilities for post-processing alignments in the SAM format, such as indexing, variant caller and alignment viewer, and thus provides universal tools for processing read alignments. AVAILABILITY: http://samtools.sourceforge.net.
+SP  - 2078
+EP  - 2079
+VL  - 25
+IS  - 16
+AN  - 19505943
+UR  - https://pubmed.ncbi.nlm.nih.gov/19505943
+DO  - 10.1093/bioinformatics/btp352
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2723002/
+U1  - 19505943[pmid]
+U2  - PMC2723002[pmcid]
+U4  - btp352[PII]
+J2  - Bioinformatics
+JF  - Bioinformatics (Oxford, England)
+KW  - Algorithms
+KW  - Base Sequence
+KW  - Computational Biology/*methods
+KW  - Genome
+KW  - Genomics
+KW  - Molecular Sequence Data
+KW  - Sequence Alignment/*methods
+KW  - Sequence Analysis, DNA/*methods
+KW  - *Software
+CY  - England
+ER  - 
+TY  - JOUR
+ID  - Leinonen
+DB  - PubMed
+AU  - Leinonen, Rasko
+AU  - Sugawara, Hideaki
+AU  - Shumway, Martin
+AU  - International Nucleotide Sequence Database Collaboration
+T1  - The sequence read archive
+LA  - eng
+SN  - 1362-4962
+SN  - 0305-1048
+Y1  - 2011/01/
+ET  - 2010/11/09
+AB  - The combination of significantly lower cost and increased speed of sequencing has resulted in an explosive growth of data submitted into the primary next-generation sequence data archive, the Sequence Read Archive (SRA). The preservation of experimental data is an important part of the scientific record, and increasing numbers of journals and funding agencies require that next-generation sequence data are deposited into the SRA. The SRA was established as a public repository for the next-generation sequence data and is operated by the International Nucleotide Sequence Database Collaboration (INSDC). INSDC partners include the National Center for Biotechnology Information (NCBI), the European Bioinformatics Institute (EBI) and the DNA Data Bank of Japan (DDBJ). The SRA is accessible at http://www.ncbi.nlm.nih.gov/Traces/sra from NCBI, at http://www.ebi.ac.uk/ena from EBI and at http://trace.ddbj.nig.ac.jp from DDBJ. In this article, we present the content and structure of the SRA, detail our support for sequencing platforms and provide recommended data submission levels and formats. We also briefly outline our response to the challenge of data growth.
+SP  - D19
+EP  - D21
+VL  - 39
+IS  - Database issue
+AN  - 21062823
+UR  - https://pubmed.ncbi.nlm.nih.gov/21062823
+DO  - 10.1093/nar/gkq1019
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3013647/
+U1  - 21062823[pmid]
+U2  - PMC3013647[pmcid]
+U4  - gkq1019[PII]
+J2  - Nucleic Acids Res
+JF  - Nucleic acids research
+KW  - *Databases, Nucleic Acid
+KW  - *High-Throughput Nucleotide Sequencing
+CY  - England
+ER  - 
+TY  - JOUR
+ID  - Bolger
+DB  - PubMed
+AU  - Bolger, Anthony M
+AU  - Lohse, Marc
+AU  - Usadel, Bjoern
+T1  - Trimmomatic: a flexible trimmer for Illumina sequence data
+LA  - eng
+SN  - 1367-4811
+SN  - 1367-4803
+Y1  - 2014/08/01
+ET  - 2014/04/01
+AB  - MOTIVATION: Although many next-generation sequencing (NGS) read preprocessing tools already existed, we could not find any tool or combination of tools that met our requirements in terms of flexibility, correct handling of paired-end data and high performance. We have developed Trimmomatic as a more flexible and efficient preprocessing tool, which could correctly handle paired-end data. RESULTS: The value of NGS read preprocessing is demonstrated for both reference-based and reference-free tasks. Trimmomatic is shown to produce output that is at least competitive with, and in many cases superior to, that produced by other tools, in all scenarios tested. AVAILABILITY AND IMPLEMENTATION: Trimmomatic is licensed under GPL V3. It is cross-platform (Java 1.5+ required) and available at http://www.usadellab.org/cms/index.php?page=trimmomatic CONTACT: usadel@bio1.rwth-aachen.de SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.
+SP  - 2114
+EP  - 2120
+VL  - 30
+IS  - 15
+AN  - 24695404
+UR  - https://pubmed.ncbi.nlm.nih.gov/24695404
+DO  - 10.1093/bioinformatics/btu170
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4103590/
+U1  - 24695404[pmid]
+U2  - PMC4103590[pmcid]
+U4  - btu170[PII]
+J2  - Bioinformatics
+JF  - Bioinformatics (Oxford, England)
+KW  - Computational Biology
+KW  - Databases, Genetic
+KW  - High-Throughput Nucleotide Sequencing/*methods
+KW  - *Software
+CY  - England
+ER  - 
+TY  - JOUR
+ID  - Yun
+DB  - PubMed
+AU  - Yun, Taedong
+AU  - Li, Helen
+AU  - Chang, Pi-Chuan
+AU  - Lin, Michael F
+AU  - Carroll, Andrew
+AU  - McLean, Cory Y
+T1  - Accurate, scalable cohort variant calls using DeepVariant and GLnexus
+LA  - eng
+SN  - 1367-4811
+SN  - 1367-4803
+Y1  - 2021/04/05
+AB  - MOTIVATION: Population-scale sequenced cohorts are foundational resources for genetic analyses, but processing raw reads into analysis-ready cohort-level variants remains challenging. RESULTS: We introduce an open-source cohort-calling method that uses the highly accurate caller DeepVariant and scalable merging tool GLnexus. Using callset quality metrics based on variant recall and precision in benchmark samples and Mendelian consistency in father-mother-child trios, we optimize the method across a range of cohort sizes, sequencing methods and sequencing depths. The resulting callsets show consistent quality improvements over those generated using existing best practices with reduced cost. We further evaluate our pipeline in the deeply sequenced 1000 Genomes Project (1KGP) samples and show superior callset quality metrics and imputation reference panel performance compared to an independently generated GATK Best Practices pipeline. AVAILABILITY AND IMPLEMENTATION: We publicly release the 1KGP individual-level variant calls and cohort callset (https://console.cloud.google.com/storage/browser/brain-genomics-public/research/cohort/1KGP) to foster additional development and evaluation of cohort merging methods as well as broad studies of genetic variation. Both DeepVariant (https://github.com/google/deepvariant) and GLnexus (https://github.com/dnanexus-rnd/GLnexus) are open-source, and the optimized GLnexus setup discovered in this study is also integrated into GLnexus public releases v1.2.2 and later. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.
+SP  - 5582
+EP  - 5589
+VL  - 36
+IS  - 24
+AN  - 33399819
+UR  - https://pubmed.ncbi.nlm.nih.gov/33399819
+DO  - 10.1093/bioinformatics/btaa1081
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023681/
+U1  - 33399819[pmid]
+U2  - PMC8023681[pmcid]
+U4  - 6064144[PII]
+J2  - Bioinformatics
+JF  - Bioinformatics (Oxford, England)
+CY  - England
+ER  - 
+
+

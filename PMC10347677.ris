@@ -1,0 +1,34 @@
+TY  - JOUR
+DB  - PubMed
+AU  - Begum, M Baritha
+AU  - Deepa, N
+AU  - Uddin, Mueen
+AU  - Kaluri, Rajesh
+AU  - Abdelhaq, Maha
+AU  - Alsaqour, Raed
+T1  - An efficient and secure compression technique for data protection using burrows-wheeler transform algorithm
+LA  - eng
+SN  - 2405-8440
+SN  - 2405-8440
+Y1  - 2023/06/23
+AB  - Data stored on physical storage devices and transmitted over communication channels often have a lot of redundant information, which can be reduced through compression techniques to conserve space and reduce the time it takes to transmit the data. The need for adequate security measures, such as secret key control in specific techniques, raises concerns about data exposure to potential attacks. Encryption plays a vital role in safeguarding information and maintaining its confidentiality by utilizing a secret key to make the data unreadable and unalterable. The focus of this paper is to tackle the challenge of simultaneously compressing and encrypting data without affecting the efficacy of either process. The authors propose an efficient and secure compression method incorporating a secret key to accomplish this goal. Encoding input data involves scrambling it with a generated key and then transforming it through the Burrows-Wheeler Transform (BWT). Subsequently, the output from the BWT is compressed through both Move-To-Front Transform and Run-Length Encoding. This method blends the cryptographic principles of confusion and diffusion into the compression process, enhancing its performance. The proposed technique is geared towards providing robust encryption and sufficient compression. Experimentation results show that it outperforms other techniques in terms of compression ratio. A security analysis of the technique has determined that it is susceptible to the secret key and plaintext, as measured by the unicity distance. Additionally, the results of the proposed technique showed a significant improvement with a compression ratio close to 90% after passing all the test text files.
+SP  - e17602
+EP  - e17602
+VL  - 9
+IS  - 6
+AN  - 37457815
+UR  - https://pubmed.ncbi.nlm.nih.gov/37457815
+DO  - 10.1016/j.heliyon.2023.e17602
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10347677/
+U1  - 37457815[pmid]
+U2  - PMC10347677[pmcid]
+U4  - S2405-8440(23)04810-7[PII]
+J2  - Heliyon
+JF  - Heliyon
+KW  - Burrows-wheeler transform
+KW  - Encryption
+KW  - Keyed scrambling
+KW  - Move-to-front transform
+KW  - Run-length encoding (RLE)
+CY  - England
+ER  - 

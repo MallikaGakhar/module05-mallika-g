@@ -1,0 +1,36 @@
+TY  - JOUR
+DB  - PubMed
+AU  - Carter, John Lawrence
+AU  - Stevens, Harlan
+AU  - Ridge, Perry G
+AU  - Johnson, Steven Michael
+T1  - Short Sequence Aligner Benchmarking for Chromatin Research
+LA  - eng
+SN  - 1422-0067
+Y1  - 2023/09/14
+AB  - Much of today's molecular science revolves around next-generation sequencing. Frequently, the first step in analyzing such data is aligning sequencing reads to a reference genome. This step is often taken for granted, but any analysis downstream of the alignment will be affected by the aligner's ability to correctly map sequences. In most cases, for research into chromatin structure and nucleosome positioning, ATAC-seq, ChIP-seq, and MNase-seq experiments use short read lengths. How well aligners manage these reads is critical. Most aligner programs will output mapped reads and unmapped reads. However, from a biological point of view, reads will fall into one of three categories: correctly mapped, incorrectly mapped, and unmapped. While increased sequencing depth can often compensate for unmapped reads, incorrectly and correctly mapped reads appear algorithmically identical but can produce biologically significant alterations in the results. For this reason, we are benchmarking various alignment programs to determine their propensity to incorrectly map short reads. As short-read alignment is an important step in ATAC-seq, ChIP-seq, and MNase-seq experiments, caution should be taken in mapping reads to ensure that the most accurate conclusions can be made from the data generated. Our analysis is intended to help investigators new to the field pick the alignment program best suited for their experimental conditions. In general, the aligners we tested performed well. BWA, Bowtie2, and Chromap were all exceptionally accurate, and we recommend using them. Furthermore, we show that longer read lengths do in fact lead to more accurate mappings.
+SP  - 14074
+VL  - 24
+IS  - 18
+AN  - 37762379
+UR  - https://pubmed.ncbi.nlm.nih.gov/37762379
+DO  - 10.3390/ijms241814074
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10531285/
+U1  - 37762379[pmid]
+U2  - PMC10531285[pmcid]
+U4  - ijms241814074[PII]
+J2  - Int J Mol Sci
+JF  - International journal of molecular sciences
+KW  - ChIP-seq
+KW  - NGS
+KW  - alignment programs
+KW  - *Chromatin/genetics
+KW  - *Benchmarking
+KW  - Sequence Alignment
+KW  - Genome
+KW  - High-Throughput Nucleotide Sequencing/methods
+KW  - Sequence Analysis, DNA/methods
+KW  - Software
+KW  - Algorithms
+CY  - Switzerland
+ER  - 
